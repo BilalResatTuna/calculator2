@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Barışalım mı?</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 100px;
+      font-family: sans-serif;
+    }
+
+    #yes {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+    }
+
+    #no {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Barışalım mı? 🥺</h2>
+  <button id="yes">Evet</button>
+  <button id="no">Hayır</button>
+
+  <script>
+    let clickCount = 0;
+    const yes = document.getElementById("yes");
+    const no = document.getElementById("no");
+
+    no.onclick = () => {
+      clickCount++;
+      yes.style.fontSize = 16 + clickCount * 4 + "px";
+      yes.style.padding = 10 + clickCount * 2 + "px";
+
+      if (clickCount >= 6) {
+        yes.style.position = "fixed";
+        yes.style.top = 0;
+        yes.style.left = 0;
+        yes.style.width = "100vw";
+        yes.style.height = "100vh";
+        yes.style.zIndex = 999;
+        yes.style.fontSize = "32px";
+        yes.innerText = "Hadi amaa, barışıyoruz 😤";
+        no.style.display = "none";
+      }
+    };
+
+    yes.onclick = () => {
+      alert("Yaşasın! Barıştık! 💖");
+    };
+  </script>
+</body>
+</html>

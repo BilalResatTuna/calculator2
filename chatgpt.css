@@ -1,0 +1,52 @@
+body {
+  display: flex; /* Sayfayı yatay ve dikey ortalamak için flexbox kullan */
+  justify-content: center; /* Yatayda ortala */
+  align-items: center; /* Dikeyde ortala */
+  height: 100vh; /* Sayfa yüksekliğini tüm ekran yap */
+  background: #f3f3f3; /* Arka plan rengini açık gri yap */
+  font-family: Arial, sans-serif; /* Yazı fontunu ayarla */
+}
+
+.calculator {
+  background: #222; /* Hesap makinesi kutusunun arka planını koyu yap */
+  padding: 20px; /* İç boşluk ekle, kenarlardan uzaklaştır */
+  border-radius: 10px; /* Kenarları yuvarlat */
+  box-shadow: 0 0 10px rgba(0,0,0,0.5); /* Hafif gölge ekle */
+}
+
+.display {
+  width: 100%; /* Ekranı kutu genişliği kadar yap */
+  height: 50px; /* Ekran yüksekliği */
+  margin-bottom: 10px; /* Alt boşluk bırak */
+  font-size: 24px; /* Yazı boyutu */
+  text-align: right; /* Yazıyı sağa hizala */
+  padding: 10px; /* İç boşluk ekle */
+  border: none; /* Kenarlık yok */
+  border-radius: 5px; /* Kenarları hafif yuvarlat */
+  background: #eee; /* Arka plan rengini açık gri yap */
+}
+
+.buttons {
+  display: grid; /* Butonları ızgara düzeninde göster */
+  grid-template-columns: repeat(4, 60px); /* 4 sütun, her biri 60px */
+  gap: 10px; /* Butonlar arası boşluk */
+}
+
+button {
+  height: 50px; /* Buton yüksekliği */
+  font-size: 18px; /* Yazı boyutu */
+  border: none; /* Kenarlık yok */
+  border-radius: 5px; /* Kenarları yuvarlat */
+  cursor: pointer; /* Fare üzerine gelince imleç pointer */
+  background: #444; /* Buton arka planı koyu gri */
+  color: #fff; /* Yazı rengi beyaz */
+}
+
+button:hover {
+  background: #555; /* Üzerine gelince buton biraz açılır */
+}
+
+button.operator { background: orange; }  /* + - * / butonları turuncu */
+button.equal { background: green; color: white; } /* = butonu yeşil, yazı beyaz */
+button.clear { background: red; color: white; }   /* C butonu kırmızı, yazı beyaz */
+button.backspace { background: #555; } /* ⌫ butonu koyu gri */

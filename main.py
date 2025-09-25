@@ -14,4 +14,4 @@ async def on_ready():
 async def selam(ctx):
     await ctx.send("Selam! Naber?")
 
-bot.run("MTIzNTY0ODY2Mjc2ODU4Njc2NA.G8aRH2.hXctH6RSOEKE5tdyPCPL69x_cv8Fr1Hjo6Izgc")
+bot.run("")
